@@ -1,0 +1,8 @@
+escuela_02_mayo.Alumno
+Escuela_02_Mayo.Alumno
+Escuela_02_Mayo.Escuela
+escuela_02_mayo.Profesor
+Escuela_02_Mayo.Profesor
+escuela_02_mayo.Administrativo
+escuela_02_mayo.Escuela
+Escuela_02_Mayo.Administrativo

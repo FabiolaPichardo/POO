@@ -1,0 +1,74 @@
+====== Lunes 29 Enero 2024 ========
+
+Un constructor es el que construye la clase (inicializa los valores para poder ser utilizado), y su nombre es el mismo que el de la clase. Si ves un método con el mismo nombre de la clase, es un constructor.
+No es de a huevo, Java lo genera en automático/predeterminado si tu no lo pones, y lo inicializa en cero o vacío. 
+No podemos repetir un constructor (error) porque si no hay una sobrecarga. Para arreglarlo solo cambia los parámetros del método.
+Regularmente todos los atibutos de una clase son privados.
+Hay dos formas de inicializar un atributo, una es correcta y otra incorrecta pero ambas son válidas. La primera es usando _ this.atrributo y la segunda es solo omitirla.
+Cuando un atributo es obligatorio usa el _this._
+Por cada atributo tendrá su set y su get.
+Si tienes un set entonces tienes que asignar valores.
+Si tienes un get entonces va a retornar el tipo de dato de la variable.
+Por cada atributo debemos tener un set y un get
+
+
+======= Martes 30 Enero 2024 =======
+
+Para hacer una Java Main Class (o algo que no aparezca en el menu) ve a la opción "Others"
+
+VINCULAR Cuenta y Principal_cuenta
+1. Declarar un objeto de tipo cuenta
+2. Crear al objeto. Si no le pones parámetros te envía al constructor predeterminado, si le pones parámetros te envía al segundo costructor.
+Cuando un método es privado solo puedes vizualizarlo dentro de su clase. Así que para vincularlos a otra clase tienes que cambiarlos a públicos.
+
+Hay errores/excepciones en tiempo de diseño y en tiempo de ejecución.
+
+IMPORTAR LIBRERÍAS  import java. ...
+
+Para acortar el sout puedes usar el 
+    PrintStream nombre_variable = System.out;
+    nombre_variable.println();
+
+
+======== Jueves 01 Febrero 2024 ========
+
+Un set es una asignacion de una valor, y co un get se obtiene un valor.
+Una sobrecarga es que se llaman igual pero difieren en los parámetros (los parámetros son lo que está dentro de los paréntesis)
+set = void    
+
+
+======= Martes 06 Febrero 2024 =======
+
+Hay algo que es insertar el código automaticamente, se hace con:  Click derecho > Insert code > Seleccionas una opcion
+Hoy lo usamos para insertar un Getter and Setter
+
+Para inicializar unos cuantos valores consultamos el Aski
+
+Cuando queremos que el programa nos muestre un dato aleatorio (número/letra) podemos usar el 'random'
+    return (int)((fin-ini+1)*Math.random()+ini);
+
+
+======= Jueves 08 Febrero 2024 =======
+
+Un import anexa un caracter o una cadena de texto. Todo texto es semejante a un vector, podemos verlo como celdas, y por lo tanto tiene longitud
+
+
+======= Martes 13 Febrero 2024 =======
+
+Dentro de try{ se encuantra el código que posiblemente tiene errores que se vana quedar en el catch{
+error.printStackTrace();  //Muestra la ruta que sigue Java para encontrar el rchivo internamente
+
+
+======= Lunes 19 Febrero 2024 ========
+
+arr.lenght = fila = numFilas
+arr[1].length = colum = numColumnas
+
+
+
+
+======= Jueves 06 Marzo 2024 =======
+
+La clase padre recibe el nombre de superclase
+Cuando en una clase tienes más de dos clases la primera debe ser publica, las demás ya no
+Para herencia simple se utiliza la palabra extends, primero nombreClaseHija extends clasepadre

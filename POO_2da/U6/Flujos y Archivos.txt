@@ -1,0 +1,42 @@
+MANEJO ARCHIVOS DE TEXTO
+define una ruta, un nombre para el archivo txt
+se usa try catch
+en try
+//Escritura
+declarar un objeto de FileWriter que reciba la ruta
+ese objeto escribirá lo q quieras con .write()
+importante, cerrar el objeto con .close()
+//Lectura
+declara un objeto de FileReader que reciba la ruta
+declara un BufferReader que reciba el objeto de FileReader
+declara algo con que ir leyendo cada linea (string linea)
+haz un while ((linea será igual a lo que lea el buffer.readLine()) no nulo){ imprimir la linea en cuestión }
+terminando el while cierra el objeto de BufferedReader.close();
+vas a cachar una (IOExcepcion) que imprima un StackTrace
+
+
+MANEJO ARCHIVOS BINARIOS
+definimos una ruta
+ponemos try
+//Escritura binaria
+instanciar un FileOutputStream que reciba la ruta
+ahora un DataOutputStream que reciba el FOS
+para el DOS escribir con .writeTipoDato(y escribes)
+luego cierra el objeto .close()
+//Lectura binaria
+haz un FileInputStream que reciba la rura
+luego un DataInputStream que reciba el FIS
+soutea lo q haya leído el dis.readTipoDato
+cierra el dis.close
+cacha un IOExcepcion, e.printStackTrace()
+
+
+CON ARCHIVOS PERSISTENTES (CLASES)
+Tienes una clase con sus atributos, constructor/es, setters y getters, y su toString
+toString retorna, de la clase, los atributos
+//Serialización
+try (como 'condicion', un objeto ObjectInputStream que recibe(nuevo fos(con una ruta)
+un objeto de la clase que vas a serializar(guardar), pero no será new, sino (nombreClase) el ois.readObject()
+souteas el objeto serializado *el de la clase pues
+cachas IOException, barrita, ClassNotFoundException e { e.printStrackTrace}
+

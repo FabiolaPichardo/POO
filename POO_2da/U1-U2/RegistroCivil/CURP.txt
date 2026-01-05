@@ -1,0 +1,27 @@
+CÓMO ARMAR UN CURP
+
+Fabiola -> nombre
+Pichardo -> apellidoP
+Ortega -> apellidoM
+16 -> dia
+12 -> mes
+2005 -> a 
+Mujer -> sexo
+Guanajuato -> estado
+
+PIOF051216MGTCRBA5
+
+1. Primeras dos letras apellido paterno
+2. Primer letra apellido materno
+3. Primer letra nombe
+4. Año/mes/día nacimiento
+5. Clave por entidad
+6. Primer consonante interna del primer apellido
+7. Primer consonante interna del segundo apellido
+8. Homoclave
+
+
+/*leer.nextLine().toUpperCase() --> toUppercase va convirtiendo los datos ingresados en mayusculas*/
+/*variable.substring(posicion, posicion+1)
+  variable.substring(posicion desde la que quieres empezar)*/
+/*variable.charAt(i) --> trae el caracter en el indice "i" solicitado*/

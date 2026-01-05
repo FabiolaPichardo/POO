@@ -1,0 +1,27 @@
+package Arreglos;
+
+/**
+ *
+ * @author kike
+ */
+public class Prueba_letras {
+    public static void main(String[] args) {
+       int i;
+        Object arr[] = new W[3];
+       arr[0] = new  W();
+       arr[1] = new A();
+       arr[2] = new D();
+       // ((CLASE)posicionArreglo).metodo o propiedad
+       ((W)arr[0]).propio_w();
+       ((A)arr[1]).propio_a();
+       ((D)arr[2]).propio_d();
+       i=0;
+       do{
+           System.out.println("arr["+i+"]= "+((W)arr[i]).view()+"\n");
+           i++;
+       }while(i < arr.length);
+       
+       
+    }
+    
+}
